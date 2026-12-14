@@ -1,18 +1,133 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>률플레이</title>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>률플레이 (률스튜디오) | 슬라임 토스 1.3 공식 홈페이지</title>
+<meta name="description" content="당기면 0.3배속 불릿타임 기관총 연사, 전장에서 부딪히면 황금 왕슬라임 물리 합체! 강제 전면광고 없는 100% 무료 세로 한 손 핀볼 로그라이크 디펜스 〈슬라임 토스: 남은 건 슬라임뿐〉">
+<meta property="og:title" content="슬라임 토스 1.3 | 당기면 슬로우 연사, 부딪히면 황금 왕슬라임 합체!">
+<meta property="og:description" content="강제 전면광고 0개 · 100% 무료 한 손 핀볼 디펜스. Google Play에서 지금 무료 플레이!">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ryulplay.github.io/">
 <style>
-:root{--bg:#fbf8f1;--fg:#2b2233;--mute:#6b6274;--accent:#6a3fa0;color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root{--bg:#1b1622;--fg:#f1eaf7;--mute:#b3a8c0;--accent:#c9a4f5}}
-body{background:var(--bg);color:var(--fg);font-family:"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;line-height:1.7;margin:0;padding:32px 16px 56px}
-main{max-width:44rem;margin:0 auto}
-h1{font-size:1.6rem} a{color:var(--accent)} p{color:var(--mute)}
-</style></head><body><main>
-<h1>률플레이</h1>
-<p>률스튜디오의 게임 브랜드 률플레이가 만드는 모바일 게임의 안내 페이지입니다. 문의: roypapa0429@gmail.com</p>
-<h2>슬라임 토스</h2>
-<ul>
-<li><a href="slime-toss-privacy.html">개인정보처리방침</a></li>
-<li><a href="slime-toss-privacy-en.html">Privacy Policy (English)</a></li>
-</ul>
-</main></body></html>
+  :root {
+    --bg: #0f0c18; --card: #1a1528; --card2: #241d38; --border: #382e56;
+    --gold: #f5c451; --coral: #f26c63; --mint: #34d399; --text: #f8fafc; --muted: #a39bb8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0; background: radial-gradient(circle at 50% 0%, #271b3d 0%, var(--bg) 55%);
+    color: var(--text); font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 32px 18px 64px; }
+  .brand-bar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; flex-wrap: wrap; gap: 10px; }
+  .brand-tag { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; color: var(--gold); font-size: 15px; letter-spacing: 0.02em; }
+  .badge { background: rgba(52,211,153,0.16); color: var(--mint); border: 1px solid rgba(52,211,153,0.35); border-radius: 999px; padding: 3px 11px; font-size: 12px; font-weight: 700; }
+  .hero {
+    background: linear-gradient(135deg, #211834 0%, #2d1832 100%);
+    border: 2px solid var(--gold); border-radius: 20px; padding: 28px 24px; text-align: center;
+    box-shadow: 0 18px 48px rgba(0,0,0,0.45); margin-bottom: 28px;
+  }
+  .hero h1 { margin: 8px 0 10px; font-size: clamp(24px, 5vw, 36px); line-height: 1.25; color: #fff; }
+  .hero h1 span { color: var(--gold); }
+  .hero p { margin: 0 auto 22px; max-width: 640px; color: #e2d9f3; font-size: 15.5px; }
+  .cta-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 14px 24px; border-radius: 12px; font-weight: 800; font-size: 15.5px;
+    text-decoration: none; transition: transform 0.14s ease, filter 0.14s ease;
+  }
+  .btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
+  .btn-play { background: linear-gradient(135deg, var(--coral), #e14b42); color: #fff; box-shadow: 0 8px 22px rgba(242,108,99,0.38); }
+  .btn-yt { background: var(--card2); color: var(--gold); border: 1px solid var(--border); }
+  .sec-title { font-size: 20px; color: var(--gold); margin: 32px 0 14px; font-weight: 800; }
+  .feat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+  .feat { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+  .feat h3 { margin: 0 0 6px; font-size: 15.5px; color: var(--mint); }
+  .feat p { margin: 0; font-size: 13.5px; color: var(--muted); }
+  .shorts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .short-box { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 12px; text-align: center; }
+  .short-box iframe { width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 12px; background: #000; }
+  .short-box p { margin: 8px 0 2px; font-size: 13.5px; font-weight: 700; color: #f1eaf7; }
+  .next-card {
+    margin-top: 32px; background: var(--card); border: 1px dashed var(--border);
+    border-radius: 16px; padding: 18px 20px;
+  }
+  .next-card h3 { margin: 0 0 6px; font-size: 16px; color: var(--gold); }
+  .next-card p { margin: 0; font-size: 13.5px; color: var(--muted); }
+  footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  footer a { color: #c9a4f5; text-decoration: none; margin-right: 14px; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand-bar">
+    <div class="brand-tag">▶ 률플레이 · RYUL STUDIO</div>
+    <span class="badge">강제 전면광고 0개 · 100% 무료 게임</span>
+  </div>
+
+  <section class="hero">
+    <span class="badge">v1.3 대규모 도파민 개조 업데이트</span>
+    <h1>슬라임 토스: <span>남은 건 슬라임뿐</span></h1>
+    <p>압류당한 마왕성 길목을 지키는 마왕 마루의 세로 한 손 핀볼 로그라이크 디펜스!<br>당기면 0.3배속 불릿타임 기관총 연사, 전장에서 슬라임끼리 부딪히면 즉석 황금 왕슬라임 물리 합체!</p>
+    <div class="cta-row">
+      <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.ryulplay.slimetoss" target="_blank" rel="noopener">📲 Google Play 무료 다운로드</a>
+      <a class="btn btn-yt" href="https://www.youtube.com/@ryulplay/shorts" target="_blank" rel="noopener">🎬 공식 유튜브 (@ryulplay)</a>
+      <a class="btn btn-yt" href="https://x.com/ryuls0429" target="_blank" rel="noopener">🐦 공식 X (@ryuls0429)</a>
+    </div>
+  </section>
+
+  <h2 class="sec-title">⚡ 1.3 핵심 손맛 4가지</h2>
+  <div class="feat-grid">
+    <div class="feat">
+      <h3>① 0.3x 불릿타임 일제 사격</h3>
+      <p>전장을 꾹 당기면 시간이 느려지며 탄창이 장전되고, 손을 떼면 기관총처럼 슬라임 탄막이 쏟아집니다.</p>
+    </div>
+    <div class="feat">
+      <h3>② ×2 범퍼 &amp; 황금 왕슬라임 합체</h3>
+      <p>용사가 흘린 드랍템 범퍼로 슬라임을 2배 증식시키고, 전장 충돌로 황금 왕슬라임을 합체·폭발시키세요.</p>
+    </div>
+    <div class="feat">
+      <h3>③ 골라 쓰는 마왕 필살기 3종</h3>
+      <p>왕실 직사포 · 전 화면 심연 마법진 '진 영역전개' · 거대 운석 '왕슬라임 낙하' 중 내 비기를 선택해 출격합니다.</p>
+    </div>
+    <div class="feat">
+      <h3>④ 00:00 마지막 보스 완전 소탕전</h3>
+      <p>시간 버티기 클리어 없음! 마지막에 총돌격하는 강제부활 성녀·냄비뚜껑 철밥통·만렙 고인물을 전멸시켜야 진짜 승리!</p>
+    </div>
+  </div>
+
+  <h2 class="sec-title">🎬 실기 플레이 쇼츠 미리보기</h2>
+  <div class="shorts-grid">
+    <div class="short-box">
+      <iframe src="https://www.youtube.com/embed/_Qqd_9fq_5c" title="불릿타임 연사 & 황금 왕슬라임 합체" loading="lazy" allowfullscreen></iframe>
+      <p>불릿타임 연사 + ×2 멀티볼 + 황금 왕슬라임 합체</p>
+    </div>
+    <div class="short-box">
+      <iframe src="https://www.youtube.com/embed/7t4NjsNxAOg" title="골라 쓰는 마왕 필살기 3종" loading="lazy" allowfullscreen></iframe>
+      <p>직사포 vs 진 영역전개 vs 왕슬라임 낙하</p>
+    </div>
+    <div class="short-box">
+      <iframe src="https://www.youtube.com/embed/EFVv6NVSPP8" title="00:00 마지막 보스 웨이브 소탕전" loading="lazy" allowfullscreen></iframe>
+      <p>00:00 마지막 보스 웨이브 총돌격 완전 소탕전</p>
+    </div>
+  </div>
+
+  <div class="next-card">
+    <h3>🏰 차기작 개발 중 — 률플레이 유니버스 2탄 〈마왕성 본성 재건〉</h3>
+    <p>1탄 엔딩 한 달 뒤, 성 담보 은행이 붙여 놓은 본성 5구역 압류 딱지를 떼어내며 옛 간부들을 복직시키고 감사관 '또박' 몰래 이중장부를 굴리는 세로 한 손 격자 합성 × 분식회계 디펜스가 이어집니다.</p>
+  </div>
+
+  <footer>
+    <div>
+      <a href="slime-toss-privacy.html">개인정보처리방침</a>
+      <a href="slime-toss-privacy-en.html">Privacy Policy (English)</a>
+      <a href="app-ads.txt">app-ads.txt</a>
+    </div>
+    <div>© 률스튜디오 (Ryul Studio · 률플레이)</div>
+  </footer>
+</div>
+</body>
+</html>
