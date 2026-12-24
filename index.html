@@ -8,6 +8,7 @@
 <meta property="og:title" content="슬라임 토스 1.6 | 합치면 젤리 슬라임, 겨눠 튕겨!">
 <meta property="og:description" content="슬라임 둘을 합치면 젤리 슬라임! 94가지 젤리 슬라임과 숨은 레시피를 찾아보세요. 결제 없음, 강제 광고 없음.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://ryulplay.github.io/slime-toss/cover.jpg">
 <meta property="og:url" content="https://ryulplay.github.io/">
 <style>
   :root {
@@ -59,6 +60,18 @@
   footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
   footer a { color: #c9a4f5; text-decoration: none; margin-right: 14px; }
   footer a:hover { text-decoration: underline; }
+  #recipe { text-align:center; background:var(--card); border:1px solid var(--border); border-radius:20px; padding:24px 12px; word-break:keep-all; }
+  #recipe h2 {font-size:clamp(18px,4vw,24px);line-height:1.35;margin:8px auto 16px}
+  #recipe .options {display:flex;justify-content:center;gap:clamp(6px,2vw,14px)}
+  #recipe button {min-width:0;flex:0 1 112px;cursor:pointer;font:inherit;font-weight:700;border:2px solid var(--border);border-radius:16px;color:var(--text);background:var(--card2);padding:8px 4px}
+  #recipe button:is(:hover,[aria-pressed="true"]) {border-color:var(--gold);color:var(--gold)}
+  #recipe button:focus-visible {outline:3px solid var(--mint);outline-offset:2px}
+  #recipe img {display:block;object-fit:contain;margin:auto;max-width:100%;height:auto}
+  #recipe .pair {display:flex;align-items:center;justify-content:center;gap:10px;margin:14px auto 4px;color:var(--mint);font-size:22px}
+  #recipe .pair img {margin:0;width:19%;max-width:76px}
+  #recipe .pair img:last-child {width:28%;max-width:114px}
+  #recipe strong {color:var(--gold);font-size:22px}
+  #recipe p {margin:4px auto 16px;max-width:32em;color:#e2d9f3;font-size:15px}
 </style>
 </head>
 <body>
@@ -75,10 +88,52 @@
     <p>약한 슬라임들을 모아 손으로 합치고, 겨눠 튕기면, 저마다 다른 방식으로 용사 떼를 쓸어버립니다.<br>마왕 마루와 슬라임들이 마왕성 앞마당을 지키는 세로 한 손 합체 디펜스. 결제도 강제 광고도 없이 엔딩까지 갈 수 있어요.</p>
     <div class="cta-row">
       <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.ryulplay.slimetoss" target="_blank" rel="noopener">📲 Google Play 무료 다운로드</a>
+      <a class="btn btn-yt" href="#recipe">젤리 합쳐 보기</a>
       <a class="btn btn-yt" href="https://www.youtube.com/@ryulplay/shorts" target="_blank" rel="noopener">🎬 공식 유튜브 (@ryulplay)</a>
       <a class="btn btn-yt" href="https://x.com/ryuls0429" target="_blank" rel="noopener">🐦 공식 X (@ryuls0429)</a>
     </div>
   </section>
+
+  <section id="recipe" aria-labelledby="mix-title">
+    <span class="badge">슬라임 토스 · 젤리 레시피</span>
+    <h2 id="mix-title">불꽃 슬라임과 누구를 합칠까요?</h2>
+    <div class="options" role="group" aria-label="두 번째 슬라임">
+      <button type="button" aria-pressed="true" data-mix="lukewarm"><img src="slime-toss/recipe/ball_ice.png" alt="" width="80" height="80">얼음</button>
+      <button type="button" aria-pressed="false" data-mix="mint"><img src="slime-toss/recipe/ball_mint.png" alt="" width="80" height="80">민트</button>
+      <button type="button" aria-pressed="false" data-mix="honey"><img src="slime-toss/recipe/ball_honey.png" alt="" width="80" height="80">꿀</button>
+    </div>
+    <div class="pair" aria-hidden="true">
+      <img src="slime-toss/recipe/ball_flame.png" width="76" height="76" alt="">+
+      <img id="ingredient" src="slime-toss/recipe/ball_ice.png" width="76" height="76" alt="">=
+      <img id="dessert" src="slime-toss/recipe/mix_lukewarm.png" width="114" height="114" alt="">
+    </div>
+    <div aria-live="polite" aria-atomic="true">
+      <strong id="jelly-name">냉온탕젤리</strong>
+      <p id="jelly-effect">뜨겁게, 차갑게! 번갈아 네 번 맞은 병사가 비틀거려요.</p>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.ryulplay.slimetoss&amp;referrer=utm_source%3Dryulplay%26utm_medium%3Dwebsite%26utm_campaign%3Djelly16">Google Play에서 무료 설치</a>
+      <a class="btn btn-yt" href="slime-toss-web/">설치 없이 한 판</a>
+    </div>
+  </section>
+  <script>
+    (() => {
+      const results = {
+        lukewarm: ['lukewarm', '냉온탕젤리', '뜨겁게, 차갑게! 번갈아 네 번 맞은 병사가 비틀거려요.'],
+        mint: ['pas', '불꽃민트껌', '열 번 맞힐 때마다 결계 마석을 하나 되찾아요. 한 판에 최대 네 개까지!'],
+        honey: ['caramel', '불꽃꿀푸딩', '용사가 맞은 자리에 끈적한 꿀이 깔리고 불이 붙어요.']
+      }
+      const choices = document.querySelectorAll('#recipe button')
+      for (const choice of choices) choice.addEventListener('click', () => {
+        const [image, name, effect] = results[choice.dataset.mix]
+        for (const button of choices) button.setAttribute('aria-pressed', String(button === choice))
+        document.querySelector('#ingredient').src = choice.querySelector('img').src
+        document.querySelector('#dessert').src = 'slime-toss/recipe/mix_' + image + '.png'
+        document.querySelector('#jelly-name').textContent = name
+        document.querySelector('#jelly-effect').textContent = effect
+      })
+    })()
+  </script>
 
   <h2 class="sec-title">✨ 1.6에서 새로 바뀐 것</h2>
   <div class="feat-grid">
