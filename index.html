@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>률플레이 (률스튜디오) | 슬라임 토스 1.6 공식 홈페이지</title>
+<title>률플레이 (률스튜디오) | 슬라임 토스 1.6.2 공식 홈페이지</title>
 <meta name="description" content="약한 슬라임들을 모아 손으로 합치고, 겨눠 튕기면, 저마다 다른 방식으로 용사 떼를 쓸어버린다. 세로 한 손 슬라임 합체 디펜스 〈슬라임 토스: 남은 건 슬라임뿐〉">
-<meta property="og:title" content="슬라임 토스 1.6 | 합치면 젤리 슬라임, 겨눠 튕겨!">
-<meta property="og:description" content="슬라임 둘을 합치면 젤리 슬라임! 94가지 젤리 슬라임과 숨은 레시피를 찾아보세요. 결제 없음, 강제 광고 없음.">
+<meta property="og:title" content="슬라임 토스 1.6.2 | 던지고 합쳐서 막아라!">
+<meta property="og:description" content="던지고 합쳐서 막아라! 슬라임 둘을 합치면 누가 나올까? 츤데레 슬라임, 꿀잠 슬라임 같은 94가지와 숨은 레시피. 결제 없음, 강제 광고 없음.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://ryulplay.github.io/slime-toss/cover.jpg">
 <meta property="og:url" content="https://ryulplay.github.io/">
@@ -82,20 +82,20 @@
   </div>
 
   <section class="hero">
-    <img class="hero-img" src="slime-toss/cover.jpg" alt="슬라임 토스 — 합치면 젤리 슬라임, 겨눠 튕겨!" width="1024" height="500">
-    <span class="badge">v1.6 젤리 슬라임 업데이트</span>
+    <img class="hero-img" src="slime-toss/cover.jpg" alt="슬라임 토스 — 던지고 합쳐서 막아라!" width="1024" height="500">
+    <span class="badge">v1.6.2 새 이름 업데이트</span>
     <h1>슬라임 토스: <span>남은 건 슬라임뿐</span></h1>
     <p>약한 슬라임들을 모아 손으로 합치고, 겨눠 튕기면, 저마다 다른 방식으로 용사 떼를 쓸어버립니다.<br>마왕 마루와 슬라임들이 마왕성 앞마당을 지키는 세로 한 손 합체 디펜스. 결제도 강제 광고도 없이 엔딩까지 갈 수 있어요.</p>
     <div class="cta-row">
       <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.ryulplay.slimetoss" target="_blank" rel="noopener">📲 Google Play 무료 다운로드</a>
-      <a class="btn btn-yt" href="#recipe">젤리 합쳐 보기</a>
+      <a class="btn btn-yt" href="#recipe">슬라임 합쳐 보기</a>
       <a class="btn btn-yt" href="https://www.youtube.com/@ryulplay/shorts" target="_blank" rel="noopener">🎬 공식 유튜브 (@ryulplay)</a>
       <a class="btn btn-yt" href="https://x.com/ryuls0429" target="_blank" rel="noopener">🐦 공식 X (@ryuls0429)</a>
     </div>
   </section>
 
   <section id="recipe" aria-labelledby="mix-title">
-    <span class="badge">슬라임 토스 · 젤리 레시피</span>
+    <span class="badge">슬라임 토스 · 합체 레시피</span>
     <h2 id="mix-title">불꽃 슬라임과 누구를 합칠까요?</h2>
     <div class="options" role="group" aria-label="두 번째 슬라임">
       <button type="button" aria-pressed="true" data-mix="lukewarm"><img src="slime-toss/recipe/ball_ice.png" alt="" width="80" height="80">얼음</button>
@@ -108,7 +108,7 @@
       <img id="dessert" src="slime-toss/recipe/mix_lukewarm.png" width="114" height="114" alt="">
     </div>
     <div aria-live="polite" aria-atomic="true">
-      <strong id="jelly-name">냉온탕젤리</strong>
+      <strong id="jelly-name">츤데레 슬라임</strong>
       <p id="jelly-effect">뜨겁게, 차갑게! 번갈아 네 번 맞은 병사가 비틀거려요.</p>
     </div>
     <div class="cta-row">
@@ -119,9 +119,9 @@
   <script>
     (() => {
       const results = {
-        lukewarm: ['lukewarm', '냉온탕젤리', '뜨겁게, 차갑게! 번갈아 네 번 맞은 병사가 비틀거려요.'],
-        mint: ['pas', '불꽃민트껌', '열 번 맞힐 때마다 결계 마석을 하나 되찾아요. 한 판에 최대 네 개까지!'],
-        honey: ['caramel', '불꽃꿀푸딩', '용사가 맞은 자리에 끈적한 꿀이 깔리고 불이 붙어요.']
+        lukewarm: ['lukewarm', '츤데레 슬라임', '뜨겁게, 차갑게! 번갈아 네 번 맞은 병사가 비틀거려요.'],
+        mint: ['pas', '파스 슬라임', '열 번 맞힐 때마다 결계 마석을 하나 되찾아요. 한 판에 최대 네 개까지!'],
+        honey: ['caramel', '달고나 슬라임', '용사가 맞은 자리에 끈적한 꿀이 깔리고 불이 붙어요.']
       }
       const choices = document.querySelectorAll('#recipe button')
       for (const choice of choices) choice.addEventListener('click', () => {
@@ -135,11 +135,11 @@
     })()
   </script>
 
-  <h2 class="sec-title">✨ 1.6에서 새로 바뀐 것</h2>
+  <h2 class="sec-title">✨ 1.6.2에서 새로 바뀐 것</h2>
   <div class="feat-grid">
     <div class="feat">
-      <h3>합치면 젤리 슬라임</h3>
-      <p>슬라임 둘을 합치면 젤리 슬라임이 됩니다. 94가지 젤리 슬라임과 숨은 레시피를 찾아보세요. 반짝·유리·무지개·황금 희귀 젤리도 나옵니다.</p>
+      <h3>합치면 새 슬라임</h3>
+      <p>슬라임 둘을 합치면 새 슬라임이 됩니다. 츤데레 슬라임, 꿀잠 슬라임 같은 94가지와 숨은 레시피를 찾아보세요. 반짝·유리·무지개·황금 희귀 슬라임도 나옵니다.</p>
     </div>
     <div class="feat">
       <h3>마루와 마정원 새 그림</h3>
@@ -163,7 +163,7 @@
     </div>
     <div class="feat">
       <h3>② 끌어다 합치기</h3>
-      <p>두 슬라임을 겹치면 새 젤리 슬라임이 태어납니다. 끝까지 키우면 왕 젤리가 됩니다.</p>
+      <p>두 슬라임을 겹치면 새 슬라임이 태어납니다. 끝까지 키우면 왕 슬라임이 됩니다.</p>
     </div>
     <div class="feat">
       <h3>③ 카드 셋 중 하나</h3>
@@ -175,16 +175,16 @@
     </div>
   </div>
 
-  <h2 class="sec-title">📱 1.6 게임 화면</h2>
+  <h2 class="sec-title">📱 1.6.2 게임 화면</h2>
   <div class="shots-grid">
-    <img src="slime-toss/shot_1.jpg" alt="필살기 한 방에 싹쓸이" width="540" height="960" loading="lazy">
-    <img src="slime-toss/shot_2.jpg" alt="합치면 젤리 슬라임" width="540" height="960" loading="lazy">
-    <img src="slime-toss/shot_3.jpg" alt="3배탄 한 방!" width="540" height="960" loading="lazy">
-    <img src="slime-toss/shot_4.jpg" alt="레벨 업! 카드 셋 중 하나" width="540" height="960" loading="lazy">
-    <img src="slime-toss/shot_5.jpg" alt="몰려오는 적을 한꺼번에" width="540" height="960" loading="lazy">
-    <img src="slime-toss/shot_6.jpg" alt="키우면 왕 젤리!" width="540" height="960" loading="lazy">
-    <img src="slime-toss/shot_7.jpg" alt="젤리 레시피 66가지 모으기" width="540" height="960" loading="lazy">
-    <img src="slime-toss/shot_8.jpg" alt="슬라임을 모으고 키운다" width="540" height="960" loading="lazy">
+    <img src="slime-toss/shot_1.jpg" alt="몰려오는 적을 한꺼번에" width="540" height="1080" loading="lazy">
+    <img src="slime-toss/shot_2.jpg" alt="끌어다 겹치면 조합" width="540" height="1080" loading="lazy">
+    <img src="slime-toss/shot_3.jpg" alt="합치면 새 슬라임" width="540" height="1080" loading="lazy">
+    <img src="slime-toss/shot_4.jpg" alt="필살기 한 방에 싹쓸이" width="540" height="1080" loading="lazy">
+    <img src="slime-toss/shot_5.jpg" alt="레벨 업! 카드 셋 중 하나" width="540" height="1080" loading="lazy">
+    <img src="slime-toss/shot_6.jpg" alt="키우면 왕 슬라임!" width="540" height="1080" loading="lazy">
+    <img src="slime-toss/shot_7.jpg" alt="슬라임 조합 66가지 모으기" width="540" height="1080" loading="lazy">
+    <img src="slime-toss/shot_8.jpg" alt="슬라임을 모으고 키운다" width="540" height="1080" loading="lazy">
   </div>
 
   <div class="next-card">
