@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>률플레이 (률스튜디오) | 슬라임 토스 1.6.2 공식 홈페이지</title>
-<meta name="description" content="약한 슬라임들을 모아 손으로 합치고, 겨눠 튕기면, 저마다 다른 방식으로 용사 떼를 쓸어버린다. 세로 한 손 슬라임 합체 디펜스 〈슬라임 토스: 남은 건 슬라임뿐〉">
+<title>률플레이 (률스튜디오) | 라이트닝 트레이서 · 슬라임 토스 · 오디션 컷!</title>
+<meta name="description" content="한 손으로 고리를 그려 드론을 잡는 라이트닝 트레이서, 슬라임을 합쳐 던지는 슬라임 토스, 데뷔조를 고르는 오디션 컷! 률스튜디오 공식 게임과 플레이 영상을 만나 보세요.">
 <meta property="og:title" content="슬라임 토스 1.6.2 | 던지고 합쳐서 막아라!">
 <meta property="og:description" content="던지고 합쳐서 막아라! 슬라임 둘을 합치면 누가 나올까? 츤데레 슬라임, 꿀잠 슬라임 같은 94가지와 숨은 레시피. 결제 없음, 강제 광고 없음.">
 <meta property="og:type" content="website">
@@ -72,6 +72,23 @@
   #recipe .pair img:last-child {width:28%;max-width:114px}
   #recipe strong {color:var(--gold);font-size:22px}
   #recipe p {margin:4px auto 16px;max-width:32em;color:#e2d9f3;font-size:15px}
+  .lt {position:relative; isolation:isolate; overflow:hidden; margin:0 0 28px; border-radius:20px;
+    background:#0b1024; padding:clamp(22px,4vw,40px); border:1px solid #426587; word-break:keep-all}
+  .lt img {position:absolute; inset:0 0 0 auto; width:76%; height:100%; object-fit:cover; object-position:82% 32%; z-index:-2}
+  .lt::before {content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg,#0b1024 24%,rgba(11,16,36,.94) 36%,transparent 81%)}
+  .lt small {color:#7bfafa; font-weight:800; letter-spacing:.07em}
+  .lt h2 {font-size:clamp(25px,4.5vw,40px); line-height:1.2; margin:9px 0; letter-spacing:-.045em}
+  .lt p {margin:0 0 20px}
+  .lt .btn {font-size:15px; padding:11px 16px; background:#77fafa; color:#091225}
+  .lt .film {background:#172742; color:white; border:1px solid #5c7697}
+  .lt .cta-row {justify-content:flex-start; gap:9px}
+  @media(max-width:680px){
+    .lt {padding:42vw 17px 20px}
+    .lt img {width:100%; height:auto; max-height:54vw}
+    .lt::before {background:linear-gradient(0deg,#0b1024 0 calc(100% - 46vw),transparent calc(100% - 23vw))}
+    .lt p {font-size:14px}
+    .lt .btn {flex:1 1 auto; font-size:14px; padding:11px 9px}
+  }
 </style>
 </head>
 <body>
@@ -80,6 +97,17 @@
     <div class="brand-tag">▶ 률플레이 · RYUL STUDIO</div>
     <span class="badge">과금·현질 0원 · 강제 전면광고 0개</span>
   </div>
+
+  <section class="lt" id="lightning-tracer" aria-labelledby="lt-title">
+    <img src="lightning-tracer/dina.png" width="1024" height="500" alt="네온 거리를 달리는 디나와 추격 로봇">
+    <small>신작　/　한 손 스케이트 액션</small>
+    <h2 id="lt-title">라이트닝 트레이서</h2>
+    <p>드론 떼를 빙 둘러 손을 떼면 펑!</p>
+    <div class="cta-row">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.ryulplay.nightloop&amp;utm_source=ryul_home&amp;utm_campaign=lt_ring_a">Google Play 무료 설치</a>
+      <a class="btn film" href="lightning-tracer/">▶ 11초 영상 보기</a>
+    </div>
+  </section>
 
   <section class="hero">
     <img class="hero-img" src="slime-toss/cover.jpg" alt="슬라임 토스 — 던지고 합쳐서 막아라!" width="1024" height="500">
